@@ -18,4 +18,7 @@ http://teamtreehouse.com/library/soft-skills/soft-skills/introduction
    + Balance visuals
    + Make audience think
    + Use images to tell stories, not decoration
+   + Be creative, but consistent
+   + Practive, time, and script
+
 
