@@ -8,6 +8,6 @@ Preparing
 * time to prepare
 * duration
 * who's the audience
-** research audience
-** find their needs
++ research audience
++ find their needs
 
