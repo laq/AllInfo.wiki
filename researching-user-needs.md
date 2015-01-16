@@ -12,4 +12,14 @@ Interview: direct dialoge: capture feelings, desires, struggles, delights and op
          Body language is very important. You don't want feedback, you want to observe behavior. Dont analyze answers in your mind
 
 
+Analyse: 
+*affinity diagram : 
+> Write down every single observation, insight,
+> finding, comment, thought, question, design idea, etc.
+> on a post-it note real or digital.
+> Shuffle the cards, sort similar cards into groups, and identify themes in the data.
+> Label the groups
 
+*Design studio:
+> illuminate,sketch,present,critique and iterate
+> illuminate your self with the research, sketch solutions to the problems, present sketches to the others, recive critique, iterate over by synthesising critiques and "stealing" others ideas. 
