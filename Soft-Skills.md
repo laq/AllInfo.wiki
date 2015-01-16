@@ -7,7 +7,7 @@ Presentation skills:
 Preparing
 * time to prepare
 * duration
-* who's the audience
-+ research audience
-+ find their needs
+* who's the audience: 
+  + research audience
+  + find their needs
 
