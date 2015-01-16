@@ -11,3 +11,8 @@ Preparing
   + research audience
   + find their needs
 
+*Slide design: 
+  + Balance visuals
+  + Make audience think
+  + Use images to tell stories, not decoration
+
