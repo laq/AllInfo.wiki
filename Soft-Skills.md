@@ -14,7 +14,7 @@ http://teamtreehouse.com/library/soft-skills/soft-skills/introduction
   + find their needs
 
 -Delivering
- *Slide design: 
+  *Slide design: 
    + Balance visuals
    + Make audience think
    + Use images to tell stories, not decoration
