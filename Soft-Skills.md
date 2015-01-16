@@ -4,3 +4,10 @@ Presentation skills:
 * Preparing information
 * Delivering information
 * Compelling your audience to take action
+Preparing
+* time to prepare
+* duration
+* who's the audience
+** research audience
+** find their needs
+
