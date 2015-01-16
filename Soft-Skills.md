@@ -12,7 +12,7 @@ http://teamtreehouse.com/library/soft-skills/soft-skills/introduction
  * who's the audience: 
   + research audience
   + find their needs
- * "What i want them to remember, to leave with"
+ * "What i want them to remember, to leave with" end is most memorable
 
 -Delivering
  * Slide design([ex](slideshare.com)): 
