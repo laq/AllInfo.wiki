@@ -1,0 +1,2 @@
+#Bugs#
+An index out of bounds when it is almost ending an iteration, on the mutation could be caused by different numbers, between the gene size and the mutation array size which is set via de DIMENSIONS variable in the evolution runner.
