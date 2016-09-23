@@ -10,7 +10,7 @@ mkdir maildir/tmp
 mkdir maildir/new
 mkdir maildir/cur
 
-conf [file](../getmail):
+conf [file](../blob/master/getmail):
 
     # define the settings used to connect to your mailbox
     [retriever]
