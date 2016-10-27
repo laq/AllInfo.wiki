@@ -6,9 +6,10 @@ Imap must be active in gmail
 
 http://www.makethenmakeinstall.com/2013/02/script-gmail-backup-with-getmail-on-linux/
 needs: 
-`mkdir maildir/tmp`
-`mkdir maildir/new`
-`mkdir maildir/cur`
+
+    mkdir maildir/tmp
+    mkdir maildir/new
+    mkdir maildir/cur`
 
 conf [file](../blob/master/getmail):
 
