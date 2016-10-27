@@ -6,9 +6,9 @@ Imap must be active in gmail
 
 http://www.makethenmakeinstall.com/2013/02/script-gmail-backup-with-getmail-on-linux/
 needs: 
-mkdir maildir/tmp
-mkdir maildir/new
-mkdir maildir/cur
+`mkdir maildir/tmp`
+`mkdir maildir/new`
+`mkdir maildir/cur`
 
 conf [file](../blob/master/getmail):
 
@@ -47,6 +47,10 @@ conf [file](../blob/master/getmail):
     received = false
     # prevent getmail from adding a delivered_to header to the message as it is saved
     delivered_to = false
+
+RUN
+`getmail -v -r backupgmail.getmailrc`
+
 Script to unpack in folders
 
 
